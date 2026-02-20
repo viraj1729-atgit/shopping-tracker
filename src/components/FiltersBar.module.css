@@ -1,0 +1,116 @@
+.bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.row1 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.row2 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Search input */
+.searchWrap {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 10px;
+  padding: 0 12px;
+  transition: border-color 0.2s ease;
+}
+
+.searchWrap:focus-within {
+  border-color: rgba(255,209,102,0.45);
+  box-shadow: 0 0 0 3px rgba(255,209,102,0.07);
+}
+
+.searchInput {
+  background: transparent;
+  border: none;
+  padding: 9px 0;
+  flex: 1;
+  font-size: 14px;
+  color: var(--text-primary);
+  outline: none;
+  box-shadow: none;
+}
+
+.searchInput::placeholder {
+  color: var(--text-muted);
+}
+
+.clearSearch {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 11px;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: color 0.15s;
+}
+
+.clearSearch:hover {
+  color: var(--text-primary);
+}
+
+/* Selects */
+.select {
+  padding: 8px 12px;
+  border-radius: 9px;
+  font-size: 13px;
+  min-width: 130px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: var(--text-secondary);
+  cursor: pointer;
+  width: auto;
+}
+
+.select:hover {
+  border-color: rgba(255,255,255,0.2);
+}
+
+/* Reset */
+.resetBtn {
+  padding: 8px 14px;
+  border-radius: 9px;
+  border: 1px solid rgba(255,209,102,0.3);
+  background: rgba(255,209,102,0.07);
+  color: var(--accent-gold);
+  font-size: 12px;
+  font-family: var(--font-mono);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+
+.resetBtn:hover {
+  background: rgba(255,209,102,0.14);
+}
+
+/* Count */
+.count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  margin-left: 2px;
+}
+
+@media (max-width: 500px) {
+  .select { min-width: 100px; font-size: 12px; }
+}
